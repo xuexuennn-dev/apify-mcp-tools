@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-mcp-data-tools": {
+      "url": "https://mcp.apify.com/?actors=xuexuennn/b2b-domain-intel-mcp,xuexuennn/prediction-markets-mcp,xuexuennn/global-entity-compliance-mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}
